@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A premium Nordic-inspired handmade jewelry, art, and lifestyle storefront shaped by nature, silence, and craftsmanship.">
+  <title>North Atelier | Handmade Jewelry & Art</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="announcement-bar" role="status" aria-label="Shipping and payment announcements">
+    <p>FREE SHIPPING | WORLDWIDE DELIVERY | SECURE PAYMENTS</p>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner container">
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a class="brand" href="#" data-route="home" aria-label="Jonna Jinton Sweden home">
+        <span class="brand-text">
+          <strong>Jonna Jinton</strong>
+          <small>Sweden</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#" class="nav-link" data-route="home">Home</a>
+        <div class="nav-item-shop">
+          <a href="#" class="nav-link">Shop <span class="arrow">▼</span></a>
+          <div class="mega-menu">
+            <div class="mega-column">
+              <h4>Jewelry</h4>
+              <a href="#" data-route="jewelry" data-filter="all">All Jewelry</a>
+              <a href="#" data-route="jewelry" data-filter="armcuffs">Armcuffs</a>
+              <a href="#" data-route="jewelry" data-filter="bracelets">Bracelets</a>
+              <a href="#" data-route="jewelry" data-filter="necklaces">Necklaces</a>
+              <a href="#" data-route="jewelry" data-filter="earrings">Earrings</a>
+              <a href="#" data-route="jewelry" data-filter="rings">Rings</a>
+              <a href="#" data-route="product" data-product="gift-card">Gift Card</a>
+            </div>
+            <div class="mega-column">
+              <h4>Photo Prints</h4>
+              <a href="#" data-route="prints" data-filter="all">All Prints</a>
+              <a href="#" data-route="prints" data-filter="vertical">Vertical</a>
+              <a href="#" data-route="prints" data-filter="horizontal">Horizontal</a>
+              <a href="#" data-route="prints" data-filter="square">Square</a>
+            </div>
+            <div class="mega-column">
+              <h4>Paintings</h4>
+              <a href="#" data-route="art">Original Artworks</a>
+              <a href="https://auctions.jonnajintonsweden.com/" target="_blank">Live Auction ↗</a>
+            </div>
+            <div class="mega-column">
+              <h4>Music</h4>
+              <a href="#" data-route="music" data-filter="all">All Music</a>
+              <a href="#" data-route="music" data-filter="cd">CD</a>
+              <a href="#" data-route="music" data-filter="vinyl">Vinyl</a>
+            </div>
+            <div class="mega-column">
+              <h4>Extras</h4>
+              <a href="#" data-route="extras" data-filter="leather">Leather Goods</a>
+              <a href="#" data-route="extras" data-filter="ceramic">Ceramic Art</a>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="nav-link" data-route="blog">Blog</a>
+        <a href="https://www.photowall.com/designers/jonna-jinton" target="_blank" class="nav-link">Photowall ↗</a>
+        <a href="#" class="nav-link" data-route="collaborations">Collaborations</a>
+        <a href="#" class="nav-link" data-route="social">Social Media</a>
+        <a href="#" class="nav-link" data-route="store">Our Store</a>
+        <a href="#" class="nav-link" data-route="about">About Us</a>
+      </nav>
+
+      <div class="header-tools">
+        <label class="currency-select" aria-label="Currency selector">
+          <span class="sr-only">Currency</span>
+          <select id="currencySelect">
+            <option value="USD">USD ($)</option>
+            <option value="EUR">EUR (€)</option>
+            <option value="SEK">SEK (kr)</option>
+          </select>
+        </label>
+        <button class="icon-button" id="searchToggle" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 1 0 13 6.5 6.5 0 0 1 0-13Zm0-2a8.5 8.5 0 1 0 5.32 15.12l4.54 4.54 1.41-1.41-4.54-4.54A8.5 8.5 0 0 0 10.5 2Z"/></svg>
+        </button>
+        <button class="icon-button" aria-label="Account">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a5 5 0 1 0-5-5 5 5 0 0 0 5 5Zm0 2c-4.42 0-8 2.24-8 5v1h16v-1c0-2.76-3.58-5-8-5Z"/></svg>
+        </button>
+        <button class="icon-button cart-trigger" id="cartTrigger" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a2 2 0 1 0 2 2 2 2 0 0 0-2-2Zm10 0a2 2 0 1 0 2 2 2 2 0 0 0-2-2ZM6.2 6h15.3l-1.6 7.2a2 2 0 0 1-2 1.6H9a2 2 0 0 1-2-1.6L5.3 3.8H2V2h4.8Z"/></svg>
+          <span class="cart-count" id="cartCount">2</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#" data-route="home">Home</a>
+      <a href="#" data-route="jewelry" data-filter="all">Jewelry</a>
+      <a href="#" data-route="prints" data-filter="all">Photo Prints</a>
+      <a href="#" data-route="art">Original Artworks</a>
+      <a href="#" data-route="blog">Blog</a>
+      <a href="#" data-route="collaborations">Collaborations</a>
+      <a href="#" data-route="social">Social Media</a>
+      <a href="#" data-route="store">Our Store</a>
+      <a href="#" data-route="about">About Us</a>
+    </div>
+  </header>
+
+
+  <main id="main">
+    <!-- HOME VIEW -->
+    <div id="view-home" class="page-view">
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+          <p class="eyebrow">Handcrafted luxury inspired by the north</p>
+          <h1>Jewelry from the North</h1>
+          <p class="hero-text">Handcrafted pieces inspired by nature, silence, and ancient beauty.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#" data-route="jewelry" data-filter="all">Shop Jewelry</a>
+            <a class="btn btn-secondary" href="#" data-route="about">Discover Our Story</a>
+          </div>
+        </div>
+      </section>
+
+      <span id="shop" class="anchor-target" aria-hidden="true"></span>
+      <section class="section container" id="jewelry">
+        <div class="section-heading">
+          <p class="eyebrow">New Releases</p>
+          <h2>New Arrivals</h2>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-product-id="goddess-ring">
+            <div class="product-media-img" style="background-image: url('assets/goddess_ring.png'); height: 320px; background-size: cover; background-position: center;"></div>
+            <div class="product-body">
+              <h3>The Goddess Ring</h3>
+              <p class="price">$180.00</p>
+              <p>A luminous circle for the quiet rituals of everyday strength.</p>
+              <button class="text-button view-product" data-product-id="goddess-ring">Select options</button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="shield-necklace">
+            <div class="product-media media-forest" data-art="shield"></div>
+            <div class="product-body">
+              <h3>The Shield Necklace</h3>
+              <p class="price">$240.00</p>
+              <p>Layered protection with a minimal silhouette and softened edges.</p>
+              <button class="text-button view-product" data-product-id="shield-necklace">Select options</button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="water-ring">
+            <div class="product-media media-silver" data-art="water"></div>
+            <div class="product-body">
+              <h3>The Water Ring</h3>
+              <p class="price">$165.00</p>
+              <p>Fluid curves, cool reflections, and a calm hand-finished finish.</p>
+              <button class="text-button view-product" data-product-id="water-ring">Select options</button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="skadi-earrings">
+            <div class="product-media media-stone" data-art="skadi"></div>
+            <div class="product-body">
+              <h3>Skadi Earrings</h3>
+              <p class="price">$210.00</p>
+              <p>Soft sculptural drops shaped by winter wind and pale skies.</p>
+              <button class="text-button view-product" data-product-id="skadi-earrings">Select options</button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="nebula-necklace">
+            <div class="product-media media-ivory" data-art="nebula"></div>
+            <div class="product-body">
+              <h3>Nebula Necklace</h3>
+              <p class="price">$295.00</p>
+              <p>A celestial line of light for evenings that feel infinite.</p>
+              <button class="text-button view-product" data-product-id="nebula-necklace">Select options</button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="vindra-leather-bag">
+            <div class="product-media media-brown" data-art="bag"></div>
+            <div class="product-body">
+              <h3>Vindra Leather Bag</h3>
+              <p class="price">$360.00</p>
+              <p>Hand-finished leather with a quiet structure and soft grain.</p>
+              <button class="text-button view-product" data-product-id="vindra-leather-bag">Select options</button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="frost-bracelet">
+            <div class="product-media media-frost" data-art="bracelet"></div>
+            <div class="product-body">
+              <h3>Frost Bracelet</h3>
+              <p class="price">$145.00</p>
+              <p>Clean lines with a cool brightness that catches natural light.</p>
+              <button class="text-button view-product" data-product-id="frost-bracelet">Select options</button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="origin-armcuff">
+            <div class="product-media media-earth" data-art="armcuff"></div>
+            <div class="product-body">
+              <h3>Origin Armcuff</h3>
+              <p class="price">$220.00</p>
+              <p>A grounded statement piece inspired by stone, soil, and roots.</p>
+              <button class="text-button view-product" data-product-id="origin-armcuff">Select options</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <span id="about-anchor" class="anchor-target" aria-hidden="true"></span>
+      <section class="section story-section container">
+        <div class="story-media panel-image" style="background-image: url('assets/jonna_jinton.png'); background-size: cover; background-position: center;" aria-hidden="true"></div>
+        <div class="story-copy">
+          <p class="eyebrow">THE JOURNEY</p>
+          <h2>Nature, silence, air</h2>
+          <p>
+            After years in the city, our founder left behind the noise to build a slower life near water, stone, and forest light.
+            What began as a private practice became a brand shaped by handwork, memory, and a deep respect for the materials found in nature.
+          </p>
+          <p>
+            Every collection carries that transition: from urgency to stillness, from decoration to meaning, from something worn once to something cherished for years.
+          </p>
+          <a class="btn btn-secondary" href="#" data-route="about">Read More</a>
+        </div>
+      </section>
+
+      <section class="section container" id="collections">
+        <div class="section-heading">
+          <p class="eyebrow">Curated Worlds</p>
+          <h2>Our Collections</h2>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="#" data-route="jewelry" data-filter="all">
+            <div class="category-image cat-jewelry"></div>
+            <h3>Jewelry</h3>
+          </a>
+          <a class="category-card" href="#" data-route="prints" data-filter="all">
+            <div class="category-image cat-prints" style="background-image: url('assets/aurora_print.png'); background-size: cover; background-position: center;"></div>
+            <h3>Photo Prints</h3>
+          </a>
+          <a class="category-card" href="#" data-route="art">
+            <div class="category-image cat-art"></div>
+            <h3>Original Art</h3>
+          </a>
+          <a class="category-card" href="#" data-route="music" data-filter="all">
+            <div class="category-image cat-music"></div>
+            <h3>Music</h3>
+          </a>
+          <a class="category-card" href="#" data-route="extras" data-filter="leather">
+            <div class="category-image cat-leather"></div>
+            <h3>Leather Goods</h3>
+          </a>
+        </div>
+      </section>
+
+      <section class="section favorites-section" id="favorites">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Most Loved</p>
+            <h2>Our Favorites</h2>
+          </div>
+          <div class="favorites-carousel" aria-label="Featured favorites">
+            <article class="favorite-card" data-product-id="moon-vessel-ring">
+              <div class="favorite-image media-silver"></div>
+              <div class="favorite-actions">
+                <button class="view-product" data-product-id="moon-vessel-ring">Select Options</button>
+              </div>
+              <div class="favorite-copy">
+                <h3>Moon Vessel Ring</h3>
+                <p>$175.00</p>
+              </div>
+            </article>
+            <article class="favorite-card" data-product-id="birch-pendant">
+              <div class="favorite-image media-forest"></div>
+              <div class="favorite-actions">
+                <button class="view-product" data-product-id="birch-pendant">Select Options</button>
+              </div>
+              <div class="favorite-copy">
+                <h3>Birch Pendant</h3>
+                <p>$260.00</p>
+              </div>
+            </article>
+            <article class="favorite-card" data-product-id="silent-echo-cuff">
+              <div class="favorite-image media-earth"></div>
+              <div class="favorite-actions">
+                <button class="view-product" data-product-id="silent-echo-cuff">Select Options</button>
+              </div>
+              <div class="favorite-copy">
+                <h3>Silent Echo Cuff</h3>
+                <p>$240.00</p>
+              </div>
+            </article>
+            <article class="favorite-card" data-product-id="sun-thread-necklace">
+              <div class="favorite-image media-gold"></div>
+              <div class="favorite-actions">
+                <button class="view-product" data-product-id="sun-thread-necklace">Select Options</button>
+              </div>
+              <div class="favorite-copy">
+                <h3>Sun Thread Necklace</h3>
+                <p>$320.00</p>
+              </div>
+            </article>
+            <article class="favorite-card" data-product-id="stone-path-ring">
+              <div class="favorite-image media-stone"></div>
+              <div class="favorite-actions">
+                <button class="view-product" data-product-id="stone-path-ring">Select Options</button>
+              </div>
+              <div class="favorite-copy">
+                <h3>Stone Path Ring</h3>
+                <p>$150.00</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="craft-section">
+        <div class="craft-image panel-image" aria-hidden="true"></div>
+        <div class="craft-overlay container">
+          <p class="eyebrow">LOVE FROM THE NORTH</p>
+          <h2>Pure and Handcrafted</h2>
+          <p>Our pieces are made with clean materials, careful hands, and a deep love for nature.</p>
+        </div>
+      </section>
+
+      <section class="section featured-collection container">
+        <div class="featured-copy">
+          <p class="eyebrow">Signature Collection</p>
+          <h2>Valkyria</h2>
+          <p>
+            Valkyria is a tribute to strength without hardness, freedom without noise, and beauty that carries its own quiet resilience.
+            Each piece is designed like a talisman: protective, graceful, and made to accompany you through changing seasons.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#" data-route="jewelry" data-filter="necklaces">Shop Necklace</a>
+            <a class="btn btn-secondary" href="#" data-route="jewelry" data-filter="earrings">Shop Earrings</a>
+          </div>
+        </div>
+        <div class="featured-image panel-image" aria-hidden="true"></div>
+      </section>
+
+      <section class="quote-section">
+        <div class="quote-overlay"></div>
+        <div class="container quote-copy">
+          <p>&ldquo;Only when you step into your inner world, you find your true self.&rdquo;</p>
+        </div>
+      </section>
+
+      <section class="section newsletter-section container">
+        <div class="newsletter-copy">
+          <p class="eyebrow">Stay Close</p>
+          <h2>Sign up for our newsletter</h2>
+          <p>Be the first to know about new jewelry, prints, paintings, and special releases.</p>
+        </div>
+        <form class="newsletter-form">
+          <label>
+            <span class="sr-only">Email address</span>
+            <input type="email" name="email" placeholder="Email address" required>
+          </label>
+          <label class="terms">
+            <input type="checkbox" required>
+            <span>I agree to the terms and privacy policy.</span>
+          </label>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+      </section>
+
+      <section class="trust-badges" aria-label="Store benefits">
+        <div class="container trust-grid">
+          <div class="trust-item">
+            <h3>Free Shipping on All Orders</h3>
+          </div>
+          <div class="trust-item">
+            <h3>Worldwide Delivery</h3>
+          </div>
+          <div class="trust-item">
+            <h3>Safe and Secure Payments</h3>
+          </div>
+        </div>
+      </section>
+    </div> <!-- end #view-home -->
+
+    <!-- CATEGORY (JEWELRY & PRINTS) VIEW -->
+    <div id="view-category" class="page-view" hidden>
+      <div class="container page-header">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="#" data-route="home">Home</a> / <span id="categoryBreadcrumb">Category</span>
+        </nav>
+        <h1 id="categoryTitle" class="page-title">Category Title</h1>
+      </div>
+      <div class="container category-toolbar">
+        <div class="category-count"><span id="productCount">0</span> products</div>
+        <div class="category-sort">
+          <select id="sortSelect">
+            <option value="default">Default sorting</option>
+            <option value="price-low">Sort by price: low to high</option>
+            <option value="price-high">Sort by price: high to low</option>
+            <option value="latest">Sort by latest</option>
+          </select>
+        </div>
+      </div>
+      <div class="container">
+        <div class="category-layout">
+          <!-- Sidebar filters -->
+          <aside class="category-sidebar">
+            <h3>Filter by Category</h3>
+            <ul id="categoryFilterList" class="filter-list">
+              <!-- Dynamically populated -->
+            </ul>
+          </aside>
+          <!-- Product grid -->
+          <div class="category-main">
+            <div id="categoryProductGrid" class="product-grid category-grid-3">
+              <!-- Dynamically populated -->
+            </div>
+            <div class="pagination" id="categoryPagination" hidden>
+              <!-- Pagination controls -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PRODUCT DETAIL VIEW -->
+    <div id="view-product-detail" class="page-view" hidden>
+      <div class="container page-header">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="#" data-route="home">Home</a> / <a href="#" id="detailCategoryLink">Category</a> / <span id="detailProductBreadcrumb">Product Name</span>
+        </nav>
+      </div>
+      <div class="container product-detail-layout">
+        <!-- Image Gallery -->
+        <div class="product-gallery">
+          <div class="gallery-thumbnails" id="detailThumbnails">
+            <!-- Thumbnails list -->
+          </div>
+          <div class="gallery-main-container" id="detailMainImageContainer">
+            <!-- Main image loaded dynamically -->
+          </div>
+        </div>
+        <!-- Meta details -->
+        <div class="product-meta-column">
+          <h1 id="detailTitle" class="product-detail-title">Product Title</h1>
+          <div class="product-detail-price" id="detailPrice">$0.00</div>
+          
+          <div class="product-detail-desc-short" id="detailDescShort">
+            Description quote here.
+          </div>
+
+          <form id="productForm" class="product-form">
+            <!-- Dynamic options e.g. size dropdown -->
+            <div class="form-row" id="sizeSelectorRow" hidden>
+              <label for="detailSizeSelect">Size</label>
+              <select id="detailSizeSelect">
+                <!-- Size options -->
+              </select>
+            </div>
+
+            <!-- Optional addons/extras -->
+            <div class="product-addons">
+              <h4>Extras (Optional)</h4>
+              <label class="addon-option">
+                <input type="checkbox" id="addonPolishingCloth" name="addon-polishing" value="4.00">
+                <span>Add Silver Polishing Cloth (+$4.00)</span>
+              </label>
+              <label class="addon-option">
+                <input type="checkbox" id="addonGiftWrap" name="addon-wrap" value="6.70">
+                <span>Add Premium Gift Wrapping (+$6.70)</span>
+              </label>
+            </div>
+
+            <div class="purchase-row">
+              <div class="quantity-selector">
+                <button type="button" id="qtyMinus" class="qty-btn">-</button>
+                <input type="number" id="detailQty" value="1" min="1" max="99" class="qty-input">
+                <button type="button" id="qtyPlus" class="qty-btn">+</button>
+              </div>
+              <button type="submit" class="btn btn-primary btn-add-cart" id="addToCartSubmitBtn">Add to cart</button>
+            </div>
+          </form>
+
+          <!-- Accordion sections -->
+          <div class="details-accordions">
+            <details class="detail-accordion" open>
+              <summary>Product Description</summary>
+              <div class="accordion-content" id="detailLongDesc">
+                Long description text.
+              </div>
+            </details>
+            <details class="detail-accordion">
+              <summary>Shipping & Returns</summary>
+              <div class="accordion-content">
+                <p>We offer <strong>Free Worldwide Shipping</strong> on all orders. Every order is carefully packed by hand in our workshop in northern Sweden and shipped with tracking.</p>
+                <p>Returns are accepted within 30 days of receiving your package. Item must be in original condition.</p>
+              </div>
+            </details>
+            <details class="detail-accordion">
+              <summary>Jewelry Care</summary>
+              <div class="accordion-content">
+                <p>Our jewelry is crafted from solid 925 sterling silver and high-quality gold plating. To keep it shining beautifully:</p>
+                <ul>
+                  <li>Avoid contact with water, perfumes, and chemical cleaners.</li>
+                  <li>Store in a dry, dark place when not in use.</li>
+                  <li>Clean gently with a soft jewelry polishing cloth.</li>
+                </ul>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ORIGINAL ARTWORKS VIEW -->
+    <div id="view-art" class="page-view" hidden>
+      <div class="container page-header">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="#" data-route="home">Home</a> / <span>Original Artworks</span>
+        </nav>
+        <h1 class="page-title">Original Artworks</h1>
+      </div>
+      <div class="container text-layout">
+        <div class="art-auction-promo">
+          <div class="promo-text">
+            <h2>The Painting Auctions</h2>
+            <p>Jonna Jinton's original oil and acrylic paintings are sold through seasonal live auctions on our dedicated bidding platform. Each artwork is a one-of-a-kind reflection of northern nature, northern lights, winter snows, and summer solstice energy.</p>
+            <p class="announcement-highlight"><strong>Next Live Auction Begins:</strong> September 2026</p>
+            <a href="https://auctions.jonnajintonsweden.com/" target="_blank" class="btn btn-primary">Go to Bidding Platform ↗</a>
+          </div>
+          <div class="promo-image-mock category-image cat-art"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BLOG VIEW -->
+    <div id="view-blog" class="page-view" hidden>
+      <div class="container page-header">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="#" data-route="home">Home</a> / <span>Blog</span>
+        </nav>
+        <h1 class="page-title">Stories from the North</h1>
+      </div>
+      <div class="container blog-layout">
+        <div class="blog-posts-column" id="blogPostsColumn">
+          <!-- Dynamically populated -->
+        </div>
+        <aside class="blog-sidebar">
+          <div class="sidebar-widget widget-about">
+            <h3>About Jonna</h3>
+            <div class="widget-about-img" style="background-image: url('assets/jonna_jinton.png'); background-size: cover; background-position: center; height: 180px; width: 100%;"></div>
+            <p>Artist, photographer, and singer living in the small village of Grundtjärn in the north of Sweden. Here I write about my life, art, and music.</p>
+          </div>
+          <div class="sidebar-widget">
+            <h3>Recent Comments</h3>
+            <ul class="widget-list">
+              <li><strong>Marie</strong> on <em>A winter morning with ice</em></li>
+              <li><strong>David</strong> on <em>The magic of the forest</em></li>
+              <li><strong>Anna</strong> on <em>New painting release</em></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- COLLABORATIONS VIEW -->
+    <div id="view-collaborations" class="page-view" hidden>
+      <div class="container page-header">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="#" data-route="home">Home</a> / <span>Collaborations</span>
+        </nav>
+        <h1 class="page-title">Our Collaborations</h1>
+      </div>
+      <div class="container collaborations-content">
+        <div class="collab-hero">
+          <h2>Eaubottle x Jonna Jinton</h2>
+          <p class="eyebrow">Water for Life Project</p>
+          <p>We partnered with Eaubottle to design four limited edition insulated water bottles. The artwork on these bottles represents the flow of northern waters, northern lights, winter birch trees, and summer midnight sun.</p>
+          <p><strong>Every bottle sold supports drilling clean water wells in Ghana, West Africa.</strong> Through this collaboration, clean drinking water has been brought to over 3,000 residents in regional villages.</p>
+          <div class="hero-actions" style="margin-bottom: 30px;">
+            <a href="https://eaubottle.com" target="_blank" class="btn btn-primary">Eaubottle Website ↗</a>
+          </div>
+        </div>
+        <div class="collab-bottle-grid">
+          <div class="bottle-card">
+            <div class="bottle-media media-forest"></div>
+            <h3>Winter Birch</h3>
+            <p>$45.00</p>
+          </div>
+          <div class="bottle-card">
+            <div class="bottle-media media-frost"></div>
+            <h3>Northern Lights</h3>
+            <p>$45.00</p>
+          </div>
+          <div class="bottle-card">
+            <div class="bottle-media media-gold"></div>
+            <h3>Midnight Sun</h3>
+            <p>$45.00</p>
+          </div>
+          <div class="bottle-card">
+            <div class="bottle-media media-silver"></div>
+            <h3>Glacial Flow</h3>
+            <p>$45.00</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- OUR STORE VIEW -->
+    <div id="view-store" class="page-view" hidden>
+      <div class="container page-header">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="#" data-route="home">Home</a> / <span>Our Store</span>
+        </nav>
+        <h1 class="page-title">Our Physical Store</h1>
+      </div>
+      <div class="container store-layout">
+        <div class="store-info-col">
+          <h2>Welcome to Sollefteå, Sweden</h2>
+          <p>Visit our flagship store in the heart of Sollefteå, Sweden. Experience our handmade jewelry collection, view original paintings, and feel the textures of northern photography prints in person.</p>
+          
+          <h3>Address</h3>
+          <p>Djupövägen 2, 881 31 Sollefteå, Sweden<br><small>Located at the intersection of Djupövägen and Storgatan.</small></p>
+
+          <h3>Opening Hours</h3>
+          <table class="hours-table">
+            <thead>
+              <tr>
+                <th>Season</th>
+                <th>Days</th>
+                <th>Hours</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Winter Season</strong><br>(18 Aug - 28 Jun)</td>
+                <td>Wed - Fri<br>Sat<br>Sun - Tue</td>
+                <td>10:00 AM - 5:00 PM<br>10:00 AM - 3:00 PM<br>Closed</td>
+              </tr>
+              <tr>
+                <td><strong>Summer Season</strong><br>(29 Jun - 17 Aug)</td>
+                <td>Mon - Wed<br>Thu - Fri<br>Sat<br>Sun</td>
+                <td>12:00 PM - 6:00 PM<br>10:00 AM - 6:00 PM<br>10:00 AM - 3:00 PM<br>Closed</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="store-gallery-col">
+          <div class="store-image-container" style="background-image: url('assets/aurora_print.png'); background-size: cover; background-position: center; height: 350px;"></div>
+          <p class="caption">Flagship store gallery room displaying photographic canvas prints.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT US VIEW -->
+    <div id="view-about" class="page-view" hidden>
+      <div class="container page-header">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="#" data-route="home">Home</a> / <span>About Us</span>
+        </nav>
+        <h1 class="page-title">Our Story & Inspiration</h1>
+      </div>
+      <div class="container about-layout">
+        <div class="about-image-column" style="background-image: url('assets/jonna_jinton.png'); background-size: cover; background-position: center; min-height: 400px;"></div>
+        <div class="about-text-column">
+          <h2>Leaving the City for the Silence</h2>
+          <p>In 2010, at the age of 21, Jonna Jinton left her city life in Gothenburg behind. With no plan, no money, and no job, she moved 1,000 kilometers north to her family's tiny ancestral village of Grundtjärn, home to only ten residents.</p>
+          <p>Deep in the northern boreal forests, she sought a life closer to nature, a life shaped by the seasons, the freezing winter cold, and the magical quietness. Here, she discovered her voice as a singer, photographer, and painter.</p>
+          <p>Today, Jonna and her husband Johan run their studio and jewelry forge, crafting silver talismans and printing landscape photography for customers worldwide. Every piece is forged and packed in Sollefteå, Sweden, carrying with it a piece of northern silence.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SOCIAL MEDIA VIEW -->
+    <div id="view-social" class="page-view" hidden>
+      <div class="container page-header">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="#" data-route="home">Home</a> / <span>Social Media</span>
+        </nav>
+        <h1 class="page-title">Follow the Journey</h1>
+      </div>
+      <div class="container social-links-grid">
+        <a href="https://www.youtube.com/user/JonnaJinton" target="_blank" class="social-card youtube-card">
+          <h3>YouTube Channel</h3>
+          <p>Join over 4 million subscribers watching stories, vlogs, and music videos from northern Sweden.</p>
+          <span class="btn btn-secondary">Watch on YouTube ↗</span>
+        </a>
+        <a href="https://www.instagram.com/jonnajinton/" target="_blank" class="social-card instagram-card">
+          <h3>Personal Instagram</h3>
+          <p>Daily snaps of nature, lifestyle, art, and behind-the-scenes moments in Grundtjärn.</p>
+          <span class="btn btn-secondary">Follow @jonnajinton ↗</span>
+        </a>
+        <a href="https://www.instagram.com/jonnajintonjewelry/" target="_blank" class="social-card instagram-card">
+          <h3>Jewelry Instagram</h3>
+          <p>Close-up details of our handmade collections, silver forging, and customer features.</p>
+          <span class="btn btn-secondary">Follow @jonnajintonjewelry ↗</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#" data-route="home">
+          <span class="brand-text">
+            <strong>Jonna Jinton</strong>
+            <small>Sweden</small>
+          </span>
+        </a>
+        <p class="footer-intro">Exclusive handmade jewelry, art, and photo prints shaped by northern silence, nature, and craftsmanship.</p>
+      </div>
+      <nav aria-label="Products">
+        <h3>Products</h3>
+        <a href="#" data-route="jewelry" data-filter="all">Jewelry</a>
+        <a href="#" data-route="prints" data-filter="all">Photo Prints</a>
+        <a href="#" data-route="music" data-filter="all">Music</a>
+        <a href="#" data-route="product" data-product="gift-card">Gift Cards</a>
+      </nav>
+      <nav aria-label="Company">
+        <h3>Company</h3>
+        <a href="#" data-route="about">About Us</a>
+        <a href="#" data-route="blog">Blog</a>
+        <a href="#" data-route="collaborations">Collaborations</a>
+        <a href="#" data-route="social">Social Media</a>
+      </nav>
+      <nav aria-label="Service">
+        <h3>Service</h3>
+        <a href="#faq">FAQ</a>
+        <a href="#shipping">Shipping & Returns</a>
+        <a href="#care">Jewelry Care</a>
+        <a href="#terms">Terms</a>
+        <a href="#privacy">Privacy Policy</a>
+      </nav>
+      <div>
+        <h3>Contact</h3>
+        <p>Customer support: support@northatelier.com</p>
+        <p>Business: hello@northatelier.com</p>
+        <p>Stockholm Studio, Sweden</p>
+        <div class="social-row" aria-label="Social links">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Pinterest">PT</a>
+          <a href="#" aria-label="Spotify">SP</a>
+        </div>
+        <div class="payment-row" aria-label="Accepted payment methods">
+          <span>Visa</span>
+          <span>Mastercard</span>
+          <span>PayPal</span>
+          <span>Apple Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shopping cart">
+    <div class="drawer-header">
+      <h2>Your Cart</h2>
+      <button class="icon-button close-trigger" aria-label="Close cart">✕</button>
+    </div>
+    <div class="drawer-items">
+      <article class="drawer-item">
+        <div class="drawer-thumb media-gold"></div>
+        <div>
+          <h3>The Goddess Ring</h3>
+          <p>Qty 1 · $180.00</p>
+        </div>
+      </article>
+      <article class="drawer-item">
+        <div class="drawer-thumb media-forest"></div>
+        <div>
+          <h3>Skadi Earrings</h3>
+          <p>Qty 1 · $210.00</p>
+        </div>
+      </article>
+    </div>
+    <div class="drawer-summary">
+      <p>Subtotal</p>
+      <strong>$390.00</strong>
+    </div>
+    <a class="btn btn-primary drawer-checkout" href="#">Checkout</a>
+  </aside>
+
+  <div class="overlay" id="drawerOverlay" hidden></div>
+
+  <div class="search-overlay" id="searchOverlay" hidden>
+    <div class="search-panel">
+      <button class="icon-button close-trigger" aria-label="Close search">✕</button>
+      <h2>Search the collection</h2>
+      <input type="search" placeholder="Search jewelry, prints, art..." aria-label="Search products">
+      <div class="search-suggestions">
+        <a href="#shop">The Goddess Ring</a>
+        <a href="#shop">Valkyria Necklace</a>
+        <a href="#collections">Photo Prints</a>
+        <a href="#collections">Leather Goods</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
